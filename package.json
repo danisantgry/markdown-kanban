@@ -3,6 +3,17 @@
   "version": "0.1.0",
   "description": "A local Kanban board that reads and updates Markdown task lists without sending your notes anywhere.",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danisantgry/markdown-kanban.git"
+  },
+  "bugs": {
+    "url": "https://github.com/danisantgry/markdown-kanban/issues"
+  },
+  "homepage": "https://github.com/danisantgry/markdown-kanban#readme",
   "scripts": {
     "dev": "tsx src/server/index.ts",
     "build": "tsc && vite build",
