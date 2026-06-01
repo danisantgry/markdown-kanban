@@ -1,0 +1,31 @@
+{
+  "name": "markdown-kanban",
+  "version": "0.1.0",
+  "description": "A local Kanban board that reads and updates Markdown task lists without sending your notes anywhere.",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server/index.ts",
+    "build": "tsc && vite build",
+    "test": "vitest run",
+    "lint": "tsc --noEmit",
+    "preview": "tsx src/server/index.ts --prod"
+  },
+  "keywords": [
+    "kanban",
+    "markdown",
+    "tasks",
+    "local-first",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "vite": "^7.2.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^6.0.3",
+    "vitest": "^3.2.4"
+  }
+}

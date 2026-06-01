@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>markdown-kanban</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <div>
+          <p class="eyebrow">Local Markdown board</p>
+          <h1>markdown-kanban</h1>
+        </div>
+        <input id="filter" type="search" placeholder="Filter tags or text" />
+      </header>
+      <section id="board" class="board" aria-live="polite"></section>
+    </main>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
