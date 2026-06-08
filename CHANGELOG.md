@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 - 2026-06-08
+
+- Added Markdown task format documentation for status mapping, tags, priorities, and persistence.
+- Updated README with a direct link to supported task syntax.
+
 ## 0.1.1 - 2026-06-01
 
 - Updated test tooling to remove known development dependency vulnerabilities.

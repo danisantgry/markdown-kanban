@@ -1,6 +1,6 @@
 {
   "name": "markdown-kanban",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "A local Kanban board that reads and updates Markdown task lists without sending your notes anywhere.",
   "type": "module",
   "engines": {

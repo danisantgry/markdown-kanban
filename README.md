@@ -19,6 +19,8 @@
 - [x] Create Markdown task file #done @low
 ```
 
+See [`docs/MARKDOWN_FORMAT.md`](docs/MARKDOWN_FORMAT.md) for status mapping, tags, priorities, and persistence rules.
+
 ## Install
 
 ```bash
